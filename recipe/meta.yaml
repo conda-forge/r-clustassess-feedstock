@@ -3,7 +3,7 @@
 
 package:
   name: r-clustassess
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 33d123a18f4212726bca09b68990e14e27520add3e9086cf3f393b68c655fb67
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
